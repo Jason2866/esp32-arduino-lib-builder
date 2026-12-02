@@ -6,7 +6,8 @@ if [ -z $IDF_PATH ]; then
 fi
 
 if [ -z $IDF_BRANCH ]; then
-    export IDF_BRANCH="release/v5.5"
+	# pin to Tasmota IDF 5.5.5 GCC 15.3 release
+    export IDF_BRANCH="v5.5.5-gcc153-1"
 fi
 
 # Arduino branch to use
