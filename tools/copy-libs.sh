@@ -390,10 +390,6 @@ echo "    ]," >> "$AR_PLATFORMIO_PY"
 echo "" >> "$AR_PLATFORMIO_PY"
 
 echo "    ASPPFLAGS=[" >> "$AR_PLATFORMIO_PY"
-set -- $PIO_AS_FLAGS
-for item; do
-	echo "        \"$item\"," >> "$AR_PLATFORMIO_PY"
-done
 echo "        \"-x\", \"assembler-with-cpp\"" >> "$AR_PLATFORMIO_PY"
 echo "    ]," >> "$AR_PLATFORMIO_PY"
 echo "" >> "$AR_PLATFORMIO_PY"
